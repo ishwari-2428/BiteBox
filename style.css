@@ -62,3 +62,55 @@ nav a.active{
     border-radius: 10px;
     cursor:pointer;
 }
+
+.hero button:hover{
+     background-color:darkred;
+}
+
+.video_section{
+    display:flex;
+    align-items: center;
+    justify-content: space-between;
+    padding:15px;
+    gap: 40px;
+}
+
+.video_text{
+    flex:1;
+}
+.video_box{
+    flex:1;
+}
+.video_box video{
+  width:100%;
+  border-radius: 10px;
+}
+.video_text h2{
+    font-size: 32px;
+    margin-bottom:15px;
+}
+.video_text p{
+    font-size: 18px;
+    color:#444;
+}
+.about{
+    text-align: center;
+    padding:60px 20px;
+    background-color: #f9f9f9;
+}
+
+.about h2{
+    font-size: 32px;
+    margin-bottom: 15px;
+    color:rgb(202, 38, 38);
+    
+}
+
+.about p{
+    max-width: 900px;
+    margin:auto;
+    font-size: 18px;
+    color:#444;
+    line-height: 1.6;
+    
+}
