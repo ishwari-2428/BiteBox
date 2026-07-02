@@ -3,9 +3,96 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>BiteBox</title>
+    <script src="https://kit.fontawesome.com/6d1b6390d4.js" crossorigin="anonymous"></script>
+    <link href="style.css" rel="stylesheet"/>
+    <link rel="icon" type="image/x-icon" href="images/favicon_io/favicon.ico"/>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&family=Syne+Mono&display=swap" rel="stylesheet">
 </head>
 <body>
-    <h2>Menu Page</h2>
-</body>
+    <header>
+        <nav>
+            <div>
+                <!--<h2>Bite<span style="color:red">Box</span></h2>-->
+                <img src="images/llogo.png" width="120px"/>
+                <ul>
+                    <li><a href="home.html" class="active">Home</a></li>
+                    <li><a href="menu.html">Menu</a></li>
+                    <li><a href="biteDeals.html">BiteDeals</a></li>
+                    <li><a href="cart.html"><i class="fa-solid fa-cart-arrow-down"></i></a></li>
+                    <li><a href="login.html"><i class="fa-solid fa-arrow-right-to-bracket"></i>Login</a></li>                                                    
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <!--filter section-->
+    <div class="category-icons">
+       <div class="icon-box">
+        <img src="images/all.jpg"/>
+        <p>All</p>
+       </div>
+       <div class="icon-box">
+        <img src="images/burger1.jpg"/>
+        <p>Burger</p>
+       </div>
+       <div class="icon-box">
+        <img src="images/pasta.jpg"/>
+        <p>Pasta</p>
+       </div>
+       <div class="icon-box">
+        <img src="images/pizza.jpg"/>
+        <p>Pizza</p>
+       </div>
+       <div class="icon-box">
+        <img src="images/paneer_chilli.jpg"/>
+        <p>Paneer</p>
+       </div>
+       <div class="icon-box">
+        <img src="images/french_fries.jpg"/>
+        <p>Fries</p>
+       </div>
+    </div>
+
+    <!--menu section -->
+
+    <section class="menu">
+        <h2>Our menu</h2>
+        <div class="menu-container">
+            <div class="card">
+                <img src="images/burger1.jpg"/>
+                <h3>Burger</h3>
+                <p>Cheesy Burger</p>
+                <span>&#8377 199</span>
+                <button>Add to cart</button>
+            </div>
+             <div class="card">
+                <img src="images/pasta.jpg"/>
+                <h3>Pasta</h3>
+                <p>Cheesy Pasta</p>
+                <span>&#8377 250</span>
+                <button>Add to cart</button>
+            </div>
+             <div class="card">
+                <img src="images/pizza.jpg"/>
+                <h3>Pizza</h3>
+                <p>Veg Pizza</p>
+                <span>&#8377 299</span>
+                <button>Add to cart</button>
+            </div>
+             <div class="card">
+                <img src="images/paneer_chilli.jpg"/>
+                <h3>Panner</h3>
+                <p>Paneer Chilli</p>
+                <span>&#8377 150</span>
+                <button>Add to cart</button>
+            </div>
+
+
+        </div>
+
+    </section>
+<body>
 </html>
