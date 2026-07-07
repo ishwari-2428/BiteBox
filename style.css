@@ -291,6 +291,61 @@ tbody tr{
 .grand-total button:hover{
     background:darkred;
 }
+/*====   Auth CSS   =========*/
+.auth-container{
+    height: 100vh;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    background:rgb(69, 68, 68);
+
+}
+.auth-box{
+    background:white;
+    padding:40px;
+    border-radius: 10px;
+    width:320px;
+    text-align: center;
+    box-shadow: 2px 2px 20px rgb(111, 111, 111);
+}
+
+.auth-box h2{
+    margin-bottom:20px;
+}
+
+.auth-box input{
+    width:100%;
+    padding:10px;
+    margin:10px 0px;
+    border-radius: 15px;
+    border:1px solid #ddd;
+    outline:none;
+}
+
+.auth-box input:focus{
+    border-color: red;
+}
+
+.auth-box button{
+   background: red;
+   width:100%;
+   color:white;
+   border-radius: 5px;
+   padding:10px;
+   border:none;
+   cursor:pointer;
+   margin-top:10px;
+
+}
+.auth-box p{
+    font-size: 14px;
+    margin-top: 15px;
+}
+
+.auth-box a{
+    text-decoration: none;
+    color:red;
+}
 
 
 
